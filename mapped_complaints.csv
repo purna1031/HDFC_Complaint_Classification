@@ -1,0 +1,41 @@
+Complaint,Predicted_category
+Incorrect deduction of annual credit card fee.,Credit Card Issue
+Incorrect charges on my account statement.,Credit Card Issue
+Net banking account got locked without reason.,Net Banking Issue
+Online fund transfer failed but money was debited.,Net Banking Issue
+Customer care provided incorrect information.,Customer Service Issue
+Credit card was blocked without prior notice.,Credit Card Issue
+Interest rate on fixed deposit was not updated.,Account Issue
+HDFC Bank - Unable to update contact details online.,Net Banking Issue
+Delay in issuing new debit card.,Account Issue
+HDFC Bank - SMS alerts not received for transactions.,Notification Issue
+Unable to update contact details online.,Notification Issue
+Credit limit was reduced without notification.,Credit Card Issue
+Mobile banking app is frequently crashing.,Customer Service Issue
+Branch staff was unhelpful and rude.,Customer Service Issue
+Unauthorized transaction detected on my debit card.,Fraudulent Transaction
+HDFC Bank - Interest rate on fixed deposit was not updated.,Account Issue
+HDFC Bank - Unauthorized transaction detected on my debit card.,Fraudulent Transaction
+Customer support is unreachable most of the time.,Customer Service Issue
+Loan EMI was auto-debited twice.,Loan Issue
+Delayed processing of loan application.,Loan Issue
+HDFC Bank - Cheque clearance took longer than expected.,Cheque Issue
+Cash deposit machine was not working properly.,ATM Issue
+HDFC Bank - Credit limit was reduced without notification.,Credit Card Issue
+HDFC Bank - Incorrect deduction of annual credit card fee.,Credit Card Issue
+HDFC Bank - Customer care provided incorrect information.,Customer Service Issue
+SMS alerts not received for transactions.,Notification Issue
+Cheque clearance took longer than expected.,Cheque Issue
+ATM did not dispense cash but the amount was deducted.,ATM Issue
+HDFC Bank - Net banking account got locked without reason.,Net Banking Issue
+HDFC Bank - Credit card was blocked without prior notice.,Credit Card Issue
+HDFC Bank - Mobile banking app is frequently crashing.,Customer Service Issue
+HDFC Bank - Cash deposit machine was not working properly.,ATM Issue
+HDFC Bank - Branch staff was unhelpful and rude.,Customer Service Issue
+HDFC Bank - ATM did not dispense cash but the amount was deducted.,ATM Issue
+HDFC Bank - Online fund transfer failed but money was debited.,Net Banking Issue
+HDFC Bank - Loan EMI was auto-debited twice.,Loan Issue
+HDFC Bank - Delayed processing of loan application.,Loan Issue
+HDFC Bank - Delay in issuing new debit card.,Account Issue
+HDFC Bank - Incorrect charges on my account statement.,Account Issue
+HDFC Bank - Customer support is unreachable most of the time.,Customer Service Issue
